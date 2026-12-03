@@ -1,1 +1,2 @@
 # dasturlashfani
+## ma'ruzalar
