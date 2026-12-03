@@ -5,3 +5,11 @@
 - mavzu3
 - mavzu4
 - mavzu5
+## amaliy
+- amaliy1
+- amaliy2
+- amaliy3
+### tajriba
+- tajriba1
+- tajriba2
+- tajriba3
